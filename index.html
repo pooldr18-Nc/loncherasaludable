@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lonchera Saludable Perú</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4fff4;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(90deg,#4CAF50,#8BC34A);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+nav{
+    background:#2e7d32;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+section{
+    padding:50px 10%;
+}
+
+.titulo{
+    text-align:center;
+    font-size:35px;
+    color:#2e7d32;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    width:300px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    color:#388e3c;
+    margin-bottom:10px;
+}
+
+.card-content p{
+    line-height:1.5;
+}
+
+.tabla{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:30px;
+}
+
+.tabla th, .tabla td{
+    border:1px solid #ccc;
+    padding:15px;
+    text-align:center;
+}
+
+.tabla th{
+    background:#4CAF50;
+    color:white;
+}
+
+.alerta{
+    background:#ffebee;
+    padding:30px;
+    border-left:8px solid red;
+    border-radius:10px;
+}
+
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+.boton{
+    display:inline-block;
+    margin-top:20px;
+    background:#ff9800;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.boton:hover{
+    background:#f57c00;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:30px;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <h1>🥗 Lonchera Saludable Perú</h1>
+
+    <p>
+        Alimentación saludable para niños basada en recomendaciones del MINSA y la OMS
+    </p>
+
+    <a href="#loncheras" class="boton">
+        Ver Loncheras
+    </a>
+
+</header>
+
+<nav>
+
+    <a href="#beneficios">Beneficios</a>
+    <a href="#componentes">Componentes</a>
+    <a href="#loncheras">Loncheras Regionales</a>
+    <a href="#nutricion">Nutrición</a>
+    <a href="#evitar">Evitar</a>
+
+</nav>
+
+<section id="beneficios">
+
+    <h2 class="titulo">🌟 Beneficios de una Lonchera Saludable</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?q=80&w=1000" alt="Frutas">
+
+            <div class="card-content">
+
+                <h3>Más Energía</h3>
+
+                <p>
+                    Ayuda a que los niños tengan energía para aprender, jugar y concentrarse mejor en clases.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=1000" alt="Niños saludables">
+
+            <div class="card-content">
+
+                <h3>Crecimiento Saludable</h3>
+
+                <p>
+                    Los alimentos nutritivos ayudan al desarrollo físico e intelectual de los niños.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1000" alt="Comida saludable">
+
+            <div class="card-content">
+
+                <h3>Prevención de Enfermedades</h3>
+
+                <p>
+                    Una buena alimentación reduce el riesgo de obesidad y enfermedades futuras.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="componentes">
+
+    <h2 class="titulo">🍎 Componentes de una Lonchera Saludable</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?q=80&w=1000">
+
+            <div class="card-content">
+
+                <h3>⚡ Energéticos</h3>
+
+                <p>
+                    Pan, avena, quinua, camote, choclo y cereales.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?q=80&w=1000">
+
+            <div class="card-content">
+
+                <h3>💪 Formadores</h3>
+
+                <p>
+                    Pollo, huevo, queso, yogurt, pescado y leche.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?q=80&w=1000">
+
+            <div class="card-content">
+
+                <h3>🛡️ Protectores</h3>
+
+                <p>
+                    Frutas y verduras que aportan vitaminas y minerales.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="loncheras">
+
+    <h2 class="titulo">🗺️ Loncheras Saludables por Región del Perú</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1000">
+
+            <div class="card-content">
+
+                <h3>🌊 Costa</h3>
+
+                <p>
+                    ✔ Pan con pollo y palta<br>
+                    ✔ Choclo con queso<br>
+                    ✔ Mandarina<br>
+                    ✔ Refresco de limón
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?q=80&w=1000">
+
+            <div class="card-content">
+
+                <h3>⛰️ Sierra</h3>
+
+                <p>
+                    ✔ Papa con huevo<br>
+                    ✔ Quinua<br>
+                    ✔ Melocotón<br>
+                    ✔ Agua de membrillo
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?q=80&w=1000">
+
+            <div class="card-content">
+
+                <h3>🌴 Selva</h3>
+
+                <p>
+                    ✔ Yuca con pescado<br>
+                    ✔ Plátano sancochado<br>
+                    ✔ Cocona<br>
+                    ✔ Refresco de camu camu
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="nutricion">
+
+    <h2 class="titulo">📊 Nutrición y Calorías</h2>
+
+    <table class="tabla">
+
+        <tr>
+            <th>Edad</th>
+            <th>Calorías Diarias</th>
+            <th>Lonchera Recomendada</th>
+        </tr>
+
+        <tr>
+            <td>3 - 5 años</td>
+            <td>1200 - 1400 kcal</td>
+            <td>120 - 200 kcal</td>
+        </tr>
+
+        <tr>
+            <td>6 - 8 años</td>
+            <td>1400 - 1600 kcal</td>
+            <td>150 - 250 kcal</td>
+        </tr>
+
+        <tr>
+            <td>9 - 12 años</td>
+            <td>1600 - 2200 kcal</td>
+            <td>200 - 300 kcal</td>
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <p style="text-align:center; font-size:18px;">
+        Información basada en recomendaciones nutricionales de la OMS y el MINSA.
+    </p>
+
+</section>
+
+<section id="evitar">
+
+    <h2 class="titulo">🚫 Alimentos que Deben Evitarse</h2>
+
+    <div class="alerta">
+
+        <h3>Evitar en la lonchera:</h3>
+
+        <br>
+
+        <ul style="line-height:2; padding-left:25px;">
+
+            <li>❌ Gaseosas</li>
+            <li>❌ Snacks ultraprocesados</li>
+            <li>❌ Exceso de azúcar</li>
+            <li>❌ Frituras</li>
+            <li>❌ Golosinas en exceso</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>🥗 Lonchera Saludable Perú</h3>
+
+    <p>
+        Basado en recomendaciones del Ministerio de Salud del Perú (MINSA) y la Organización Mundial de la Salud (OMS)
+    </p>
+
+</footer>
+
+</body>
+</html>
